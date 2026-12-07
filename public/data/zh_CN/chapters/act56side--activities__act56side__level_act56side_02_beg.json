@@ -1,0 +1,21 @@
+{
+  "id": "act56side--activities__act56side__level_act56side_02_beg",
+  "albumId": "act56side",
+  "title": "藏宝屋",
+  "subtitle": "DS-2",
+  "code": "DS-2",
+  "avgTag": "行动前",
+  "summary": "info/activities/act56side/level_act56side_02_beg",
+  "contentSource": {
+    "provider": "prts",
+    "url": "https://prts.wiki/w/DS-2_%E8%97%8F%E5%AE%9D%E5%B1%8B/BEG",
+    "page": "DS-2_藏宝屋/BEG",
+    "kind": "scenario-html"
+  },
+  "navigation": {
+    "previousChapterId": "act56side--activities__act56side__level_act56side_st02",
+    "nextChapterId": "act56side--activities__act56side__level_act56side_02_end"
+  },
+  "blocks": [],
+  "citations": []
+}

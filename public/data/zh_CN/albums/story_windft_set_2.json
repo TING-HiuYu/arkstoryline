@@ -1,0 +1,33 @@
+{
+  "id": "story_windft_set_2",
+  "slug": "story-windft-set-2",
+  "title": "有用无用",
+  "sourceEntryType": "UNKNOWN",
+  "albumKind": "operatorRecord",
+  "homeSection": "operatorRecord",
+  "timelineRank": 0,
+  "cover": {
+    "url": "https://media.prts.wiki/f/f0/%E6%B4%BB%E5%8A%A8%E5%9B%BE%E6%A0%87_%E6%9C%89%E7%94%A8%E6%97%A0%E7%94%A8.png",
+    "source": "none",
+    "assetStatus": "missing",
+    "assetPath": "/assets/covers/zh_CN/placeholder.svg"
+  },
+  "startTime": 0,
+  "chapters": [
+    {
+      "id": "story_windft_set_2--obt__memory__story_windft_2_1",
+      "albumId": "story_windft_set_2",
+      "title": "有用无用",
+      "avgTag": "幕间",
+      "sort": 0,
+      "path": "chapters/story_windft_set_2--obt__memory__story_windft_2_1.json",
+      "downloadable": true
+    }
+  ],
+  "source": {
+    "providerId": "github-raw",
+    "revision": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
+    "path": "zh_CN/gamedata/excel/story_review_table.json"
+  },
+  "extras": []
+}

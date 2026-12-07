@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-15T23:00:03.997671+00:00",
+  "generatedAt": "2026-12-07T00:12:24.731346+00:00",
   "operators": [
     {
       "exportManifest": {
@@ -5247,6 +5247,54 @@
       "profession": "术师",
       "rarity": "5",
       "slug": "operator-35a254be0a"
+    },
+    {
+      "exportManifest": {
+        "archive": [
+          {
+            "id": "operator-35ae53a18d:archive",
+            "kind": "archive",
+            "page": "莫菲丝",
+            "sections": [
+              "基础档案",
+              "综合体检测试",
+              "综合性能检测结果",
+              "临床诊断分析"
+            ],
+            "sourceUrl": "https://prts.wiki/w/%E8%8E%AB%E8%8F%B2%E4%B8%9D",
+            "title": "档案"
+          }
+        ],
+        "confidential": [],
+        "modules": [
+          {
+            "id": "operator-35ae53a18d:module:operator-35ae53a18d:module:1",
+            "kind": "module",
+            "page": "莫菲丝",
+            "sections": [
+              "基础信息"
+            ],
+            "sourceUrl": "https://prts.wiki/w/%E8%8E%AB%E8%8F%B2%E4%B8%9D",
+            "title": "莫菲丝证章"
+          },
+          {
+            "id": "operator-35ae53a18d:module:operator-35ae53a18d:module:2",
+            "kind": "module",
+            "page": "莫菲丝",
+            "sections": [
+              "基础信息"
+            ],
+            "sourceUrl": "https://prts.wiki/w/%E8%8E%AB%E8%8F%B2%E4%B8%9D",
+            "title": "低语时光"
+          }
+        ]
+      },
+      "faction": "维多利亚",
+      "name": "莫菲丝",
+      "page": "莫菲丝",
+      "profession": "术师",
+      "rarity": "5",
+      "slug": "operator-35ae53a18d"
     },
     {
       "exportManifest": {
@@ -10756,6 +10804,16 @@
             ],
             "sourceUrl": "https://prts.wiki/w/%E8%95%BE%E7%BC%AA%E5%AE%89",
             "title": "“弹匣与花窗”"
+          },
+          {
+            "id": "operator-691b91e48d:module:operator-691b91e48d:module:3",
+            "kind": "module",
+            "page": "蕾缪安",
+            "sections": [
+              "基础信息"
+            ],
+            "sourceUrl": "https://prts.wiki/w/%E8%95%BE%E7%BC%AA%E5%AE%89",
+            "title": "胜算"
           }
         ]
       },
@@ -12624,6 +12682,13 @@
             "page": "晓歌/干员密录/1",
             "sourceUrl": "https://prts.wiki/w/%E6%99%93%E6%AD%8C/%E5%B9%B2%E5%91%98%E5%AF%86%E5%BD%95/1",
             "title": "飞进窗的羽兽"
+          },
+          {
+            "id": "operator-7e21937def:confidential:operator-7e21937def:confidential:2",
+            "kind": "confidential",
+            "page": "晓歌/干员密录/2",
+            "sourceUrl": "https://prts.wiki/w/%E6%99%93%E6%AD%8C/%E5%B9%B2%E5%91%98%E5%AF%86%E5%BD%95/2",
+            "title": "拂晓的乐声"
           }
         ],
         "modules": [
@@ -12680,6 +12745,13 @@
             "page": "青枳/干员密录/1",
             "sourceUrl": "https://prts.wiki/w/%E9%9D%92%E6%9E%B3/%E5%B9%B2%E5%91%98%E5%AF%86%E5%BD%95/1",
             "title": "复还的羽兽"
+          },
+          {
+            "id": "operator-7e3192a2dc:confidential:operator-7e3192a2dc:confidential:2",
+            "kind": "confidential",
+            "page": "青枳/干员密录/2",
+            "sourceUrl": "https://prts.wiki/w/%E9%9D%92%E6%9E%B3/%E5%B9%B2%E5%91%98%E5%AF%86%E5%BD%95/2",
+            "title": "幸运口味冰激凌"
           }
         ],
         "modules": [
@@ -14788,6 +14860,62 @@
       "exportManifest": {
         "archive": [
           {
+            "id": "operator-94f561de53:archive",
+            "kind": "archive",
+            "page": "初旬",
+            "sections": [
+              "基础档案",
+              "综合体检测试",
+              "综合性能检测结果",
+              "临床诊断分析"
+            ],
+            "sourceUrl": "https://prts.wiki/w/%E5%88%9D%E6%97%AC",
+            "title": "档案"
+          }
+        ],
+        "confidential": [
+          {
+            "id": "operator-94f561de53:confidential:operator-94f561de53:confidential:1",
+            "kind": "confidential",
+            "page": "初旬/干员密录/1",
+            "sourceUrl": "https://prts.wiki/w/%E5%88%9D%E6%97%AC/%E5%B9%B2%E5%91%98%E5%AF%86%E5%BD%95/1",
+            "title": "星空下的归途"
+          }
+        ],
+        "modules": [
+          {
+            "id": "operator-94f561de53:module:operator-94f561de53:module:1",
+            "kind": "module",
+            "page": "初旬",
+            "sections": [
+              "基础信息"
+            ],
+            "sourceUrl": "https://prts.wiki/w/%E5%88%9D%E6%97%AC",
+            "title": "初旬证章"
+          },
+          {
+            "id": "operator-94f561de53:module:operator-94f561de53:module:2",
+            "kind": "module",
+            "page": "初旬",
+            "sections": [
+              "基础信息"
+            ],
+            "sourceUrl": "https://prts.wiki/w/%E5%88%9D%E6%97%AC",
+            "title": "“全新开放”"
+          }
+        ]
+      },
+      "faction": "维多利亚",
+      "name": "初旬",
+      "page": "初旬",
+      "profession": "医疗",
+      "rarity": "4",
+      "slug": "operator-94f561de53"
+    },
+    {
+      "exportManifest": {
+        "archive": [
+          {
             "id": "operator-979b98ad42:archive",
             "kind": "archive",
             "page": "止颂",
@@ -16536,6 +16664,33 @@
       "profession": "医疗",
       "rarity": "5",
       "slug": "operator-a919494387"
+    },
+    {
+      "exportManifest": {
+        "archive": [
+          {
+            "id": "operator-a995ae92d1:archive",
+            "kind": "archive",
+            "page": "罗兰",
+            "sections": [
+              "基础档案",
+              "综合体检测试",
+              "综合性能检测结果",
+              "临床诊断分析"
+            ],
+            "sourceUrl": "https://prts.wiki/w/%E7%BD%97%E5%85%B0",
+            "title": "档案"
+          }
+        ],
+        "confidential": [],
+        "modules": []
+      },
+      "faction": "维多利亚",
+      "name": "罗兰",
+      "page": "罗兰",
+      "profession": "狙击",
+      "rarity": "4",
+      "slug": "operator-a995ae92d1"
     },
     {
       "exportManifest": {
@@ -20735,6 +20890,13 @@
             "page": "掠风/干员密录/1",
             "sourceUrl": "https://prts.wiki/w/%E6%8E%A0%E9%A3%8E/%E5%B9%B2%E5%91%98%E5%AF%86%E5%BD%95/1",
             "title": "老工厂里的一支舞"
+          },
+          {
+            "id": "operator-d89b3d7554:confidential:operator-d89b3d7554:confidential:2",
+            "kind": "confidential",
+            "page": "掠风/干员密录/2",
+            "sourceUrl": "https://prts.wiki/w/%E6%8E%A0%E9%A3%8E/%E5%B9%B2%E5%91%98%E5%AF%86%E5%BD%95/2",
+            "title": "有用无用"
           }
         ],
         "modules": [
@@ -22308,6 +22470,16 @@
             ],
             "sourceUrl": "https://prts.wiki/w/%E5%BC%95%E6%98%9F%E6%A3%98%E5%88%BA",
             "title": "三面的金币"
+          },
+          {
+            "id": "operator-e6706a66a0:module:operator-e6706a66a0:module:3",
+            "kind": "module",
+            "page": "引星棘刺",
+            "sections": [
+              "基础信息"
+            ],
+            "sourceUrl": "https://prts.wiki/w/%E5%BC%95%E6%98%9F%E6%A3%98%E5%88%BA",
+            "title": "“边界感”"
           }
         ]
       },

@@ -1,0 +1,21 @@
+{
+  "id": "act56side--activities__act56side__level_act56side_08_beg",
+  "albumId": "act56side",
+  "title": "奇妙夜",
+  "subtitle": "DS-8",
+  "code": "DS-8",
+  "avgTag": "行动前",
+  "summary": "info/activities/act56side/level_act56side_08_beg",
+  "contentSource": {
+    "provider": "prts",
+    "url": "https://prts.wiki/w/DS-8_%E5%A5%87%E5%A6%99%E5%A4%9C/BEG",
+    "page": "DS-8_奇妙夜/BEG",
+    "kind": "scenario-html"
+  },
+  "navigation": {
+    "previousChapterId": "act56side--activities__act56side__level_act56side_07_end",
+    "nextChapterId": "act56side--activities__act56side__level_act56side_08_end"
+  },
+  "blocks": [],
+  "citations": []
+}

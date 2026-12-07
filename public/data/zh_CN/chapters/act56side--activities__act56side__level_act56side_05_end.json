@@ -1,0 +1,21 @@
+{
+  "id": "act56side--activities__act56side__level_act56side_05_end",
+  "albumId": "act56side",
+  "title": "告别日",
+  "subtitle": "DS-5",
+  "code": "DS-5",
+  "avgTag": "行动后",
+  "summary": "info/activities/act56side/level_act56side_05_end",
+  "contentSource": {
+    "provider": "prts",
+    "url": "https://prts.wiki/w/DS-5_%E5%91%8A%E5%88%AB%E6%97%A5/END",
+    "page": "DS-5_告别日/END",
+    "kind": "scenario-html"
+  },
+  "navigation": {
+    "previousChapterId": "act56side--activities__act56side__level_act56side_05_beg",
+    "nextChapterId": "act56side--activities__act56side__level_act56side_06_beg"
+  },
+  "blocks": [],
+  "citations": []
+}

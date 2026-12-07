@@ -1,0 +1,21 @@
+{
+  "id": "act56side--activities__act56side__level_act56side_07_end",
+  "albumId": "act56side",
+  "title": "冒险记",
+  "subtitle": "DS-7",
+  "code": "DS-7",
+  "avgTag": "行动后",
+  "summary": "info/activities/act56side/level_act56side_07_end",
+  "contentSource": {
+    "provider": "prts",
+    "url": "https://prts.wiki/w/DS-7_%E5%86%92%E9%99%A9%E8%AE%B0/END",
+    "page": "DS-7_冒险记/END",
+    "kind": "scenario-html"
+  },
+  "navigation": {
+    "previousChapterId": "act56side--activities__act56side__level_act56side_07_beg",
+    "nextChapterId": "act56side--activities__act56side__level_act56side_08_beg"
+  },
+  "blocks": [],
+  "citations": []
+}

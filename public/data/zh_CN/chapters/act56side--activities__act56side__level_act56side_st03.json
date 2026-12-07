@@ -1,0 +1,21 @@
+{
+  "id": "act56side--activities__act56side__level_act56side_st03",
+  "albumId": "act56side",
+  "title": "天明以后",
+  "subtitle": "DS-ST-3",
+  "code": "DS-ST-3",
+  "avgTag": "幕间",
+  "summary": "info/activities/act56side/level_act56side_st03",
+  "contentSource": {
+    "provider": "prts",
+    "url": "https://prts.wiki/w/DS-ST-3_%E5%A4%A9%E6%98%8E%E4%BB%A5%E5%90%8E/NBT",
+    "page": "DS-ST-3_天明以后/NBT",
+    "kind": "scenario-html"
+  },
+  "navigation": {
+    "previousChapterId": "act56side--activities__act56side__level_act56side_08_end",
+    "nextChapterId": null
+  },
+  "blocks": [],
+  "citations": []
+}
