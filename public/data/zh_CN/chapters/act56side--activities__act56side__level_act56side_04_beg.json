@@ -1,0 +1,21 @@
+{
+  "id": "act56side--activities__act56side__level_act56side_04_beg",
+  "albumId": "act56side",
+  "title": "忘忧乡",
+  "subtitle": "DS-4",
+  "code": "DS-4",
+  "avgTag": "行动前",
+  "summary": "info/activities/act56side/level_act56side_04_beg",
+  "contentSource": {
+    "provider": "prts",
+    "url": "https://prts.wiki/w/DS-4_%E5%BF%98%E5%BF%A7%E4%B9%A1/BEG",
+    "page": "DS-4_忘忧乡/BEG",
+    "kind": "scenario-html"
+  },
+  "navigation": {
+    "previousChapterId": "act56side--activities__act56side__level_act56side_03_end",
+    "nextChapterId": "act56side--activities__act56side__level_act56side_04_end"
+  },
+  "blocks": [],
+  "citations": []
+}

@@ -1,0 +1,21 @@
+{
+  "id": "act56side--activities__act56side__level_act56side_02_end",
+  "albumId": "act56side",
+  "title": "藏宝屋",
+  "subtitle": "DS-2",
+  "code": "DS-2",
+  "avgTag": "行动后",
+  "summary": "info/activities/act56side/level_act56side_02_end",
+  "contentSource": {
+    "provider": "prts",
+    "url": "https://prts.wiki/w/DS-2_%E8%97%8F%E5%AE%9D%E5%B1%8B/END",
+    "page": "DS-2_藏宝屋/END",
+    "kind": "scenario-html"
+  },
+  "navigation": {
+    "previousChapterId": "act56side--activities__act56side__level_act56side_02_beg",
+    "nextChapterId": "act56side--activities__act56side__level_act56side_03_beg"
+  },
+  "blocks": [],
+  "citations": []
+}

@@ -1,0 +1,21 @@
+{
+  "id": "act56side--activities__act56side__level_act56side_05_beg",
+  "albumId": "act56side",
+  "title": "告别日",
+  "subtitle": "DS-5",
+  "code": "DS-5",
+  "avgTag": "行动前",
+  "summary": "info/activities/act56side/level_act56side_05_beg",
+  "contentSource": {
+    "provider": "prts",
+    "url": "https://prts.wiki/w/DS-5_%E5%91%8A%E5%88%AB%E6%97%A5/BEG",
+    "page": "DS-5_告别日/BEG",
+    "kind": "scenario-html"
+  },
+  "navigation": {
+    "previousChapterId": "act56side--activities__act56side__level_act56side_04_end",
+    "nextChapterId": "act56side--activities__act56side__level_act56side_05_end"
+  },
+  "blocks": [],
+  "citations": []
+}

@@ -1,0 +1,21 @@
+{
+  "id": "act56side--activities__act56side__level_act56side_01_end",
+  "albumId": "act56side",
+  "title": "小仙女",
+  "subtitle": "DS-1",
+  "code": "DS-1",
+  "avgTag": "行动后",
+  "summary": "info/activities/act56side/level_act56side_01_end",
+  "contentSource": {
+    "provider": "prts",
+    "url": "https://prts.wiki/w/DS-1_%E5%B0%8F%E4%BB%99%E5%A5%B3/END",
+    "page": "DS-1_小仙女/END",
+    "kind": "scenario-html"
+  },
+  "navigation": {
+    "previousChapterId": "act56side--activities__act56side__level_act56side_01_beg",
+    "nextChapterId": "act56side--activities__act56side__level_act56side_st02"
+  },
+  "blocks": [],
+  "citations": []
+}

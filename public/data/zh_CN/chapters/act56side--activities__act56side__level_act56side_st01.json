@@ -1,0 +1,21 @@
+{
+  "id": "act56side--activities__act56side__level_act56side_st01",
+  "albumId": "act56side",
+  "title": "童话伊始",
+  "subtitle": "DS-ST-1",
+  "code": "DS-ST-1",
+  "avgTag": "幕间",
+  "summary": "info/activities/act56side/level_act56side_st01",
+  "contentSource": {
+    "provider": "prts",
+    "url": "https://prts.wiki/w/DS-ST-1_%E7%AB%A5%E8%AF%9D%E4%BC%8A%E5%A7%8B/NBT",
+    "page": "DS-ST-1_童话伊始/NBT",
+    "kind": "scenario-html"
+  },
+  "navigation": {
+    "previousChapterId": null,
+    "nextChapterId": "act56side--activities__act56side__level_act56side_01_beg"
+  },
+  "blocks": [],
+  "citations": []
+}

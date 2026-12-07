@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-22T23:12:41.251214+00:00",
+  "generatedAt": "2026-12-06T23:53:39.377652+00:00",
   "schemaVersion": 1,
   "sections": {
     "cc": [],
@@ -6713,6 +6713,139 @@
         "pageTitle": "DM-ST-1 求生/NBT",
         "sourceUrl": "https://prts.wiki/w/DM-ST-1_%E6%B1%82%E7%94%9F/NBT",
         "title": "DM-ST-1 求生/NBT"
+      },
+      {
+        "chapterTitle": "DS-1 小仙女 行动前",
+        "page": "DS-1_小仙女/BEG",
+        "pageTitle": "DS-1 小仙女/BEG",
+        "sourceUrl": "https://prts.wiki/w/DS-1_%E5%B0%8F%E4%BB%99%E5%A5%B3/BEG",
+        "title": "DS-1 小仙女/BEG"
+      },
+      {
+        "chapterTitle": "DS-1 小仙女 行动后",
+        "page": "DS-1_小仙女/END",
+        "pageTitle": "DS-1 小仙女/END",
+        "sourceUrl": "https://prts.wiki/w/DS-1_%E5%B0%8F%E4%BB%99%E5%A5%B3/END",
+        "title": "DS-1 小仙女/END"
+      },
+      {
+        "chapterTitle": "DS-2 藏宝屋 行动前",
+        "page": "DS-2_藏宝屋/BEG",
+        "pageTitle": "DS-2 藏宝屋/BEG",
+        "sourceUrl": "https://prts.wiki/w/DS-2_%E8%97%8F%E5%AE%9D%E5%B1%8B/BEG",
+        "title": "DS-2 藏宝屋/BEG"
+      },
+      {
+        "chapterTitle": "DS-2 藏宝屋 行动后",
+        "page": "DS-2_藏宝屋/END",
+        "pageTitle": "DS-2 藏宝屋/END",
+        "sourceUrl": "https://prts.wiki/w/DS-2_%E8%97%8F%E5%AE%9D%E5%B1%8B/END",
+        "title": "DS-2 藏宝屋/END"
+      },
+      {
+        "chapterTitle": "DS-3 兔子洞 行动前",
+        "page": "DS-3_兔子洞/BEG",
+        "pageTitle": "DS-3 兔子洞/BEG",
+        "sourceUrl": "https://prts.wiki/w/DS-3_%E5%85%94%E5%AD%90%E6%B4%9E/BEG",
+        "title": "DS-3 兔子洞/BEG"
+      },
+      {
+        "chapterTitle": "DS-3 兔子洞 行动后",
+        "page": "DS-3_兔子洞/END",
+        "pageTitle": "DS-3 兔子洞/END",
+        "sourceUrl": "https://prts.wiki/w/DS-3_%E5%85%94%E5%AD%90%E6%B4%9E/END",
+        "title": "DS-3 兔子洞/END"
+      },
+      {
+        "chapterTitle": "DS-4 忘忧乡 行动前",
+        "page": "DS-4_忘忧乡/BEG",
+        "pageTitle": "DS-4 忘忧乡/BEG",
+        "sourceUrl": "https://prts.wiki/w/DS-4_%E5%BF%98%E5%BF%A7%E4%B9%A1/BEG",
+        "title": "DS-4 忘忧乡/BEG"
+      },
+      {
+        "chapterTitle": "DS-4 忘忧乡 行动后",
+        "page": "DS-4_忘忧乡/END",
+        "pageTitle": "DS-4 忘忧乡/END",
+        "sourceUrl": "https://prts.wiki/w/DS-4_%E5%BF%98%E5%BF%A7%E4%B9%A1/END",
+        "title": "DS-4 忘忧乡/END"
+      },
+      {
+        "chapterTitle": "DS-5 告别日 行动前",
+        "page": "DS-5_告别日/BEG",
+        "pageTitle": "DS-5 告别日/BEG",
+        "sourceUrl": "https://prts.wiki/w/DS-5_%E5%91%8A%E5%88%AB%E6%97%A5/BEG",
+        "title": "DS-5 告别日/BEG"
+      },
+      {
+        "chapterTitle": "DS-5 告别日 行动后",
+        "page": "DS-5_告别日/END",
+        "pageTitle": "DS-5 告别日/END",
+        "sourceUrl": "https://prts.wiki/w/DS-5_%E5%91%8A%E5%88%AB%E6%97%A5/END",
+        "title": "DS-5 告别日/END"
+      },
+      {
+        "chapterTitle": "DS-6 旧回忆 行动前",
+        "page": "DS-6_旧回忆/BEG",
+        "pageTitle": "DS-6 旧回忆/BEG",
+        "sourceUrl": "https://prts.wiki/w/DS-6_%E6%97%A7%E5%9B%9E%E5%BF%86/BEG",
+        "title": "DS-6 旧回忆/BEG"
+      },
+      {
+        "chapterTitle": "DS-6 旧回忆 行动后",
+        "page": "DS-6_旧回忆/END",
+        "pageTitle": "DS-6 旧回忆/END",
+        "sourceUrl": "https://prts.wiki/w/DS-6_%E6%97%A7%E5%9B%9E%E5%BF%86/END",
+        "title": "DS-6 旧回忆/END"
+      },
+      {
+        "chapterTitle": "DS-7 冒险记 行动前",
+        "page": "DS-7_冒险记/BEG",
+        "pageTitle": "DS-7 冒险记/BEG",
+        "sourceUrl": "https://prts.wiki/w/DS-7_%E5%86%92%E9%99%A9%E8%AE%B0/BEG",
+        "title": "DS-7 冒险记/BEG"
+      },
+      {
+        "chapterTitle": "DS-7 冒险记 行动后",
+        "page": "DS-7_冒险记/END",
+        "pageTitle": "DS-7 冒险记/END",
+        "sourceUrl": "https://prts.wiki/w/DS-7_%E5%86%92%E9%99%A9%E8%AE%B0/END",
+        "title": "DS-7 冒险记/END"
+      },
+      {
+        "chapterTitle": "DS-8 奇妙夜 行动前",
+        "page": "DS-8_奇妙夜/BEG",
+        "pageTitle": "DS-8 奇妙夜/BEG",
+        "sourceUrl": "https://prts.wiki/w/DS-8_%E5%A5%87%E5%A6%99%E5%A4%9C/BEG",
+        "title": "DS-8 奇妙夜/BEG"
+      },
+      {
+        "chapterTitle": "DS-8 奇妙夜 行动后",
+        "page": "DS-8_奇妙夜/END",
+        "pageTitle": "DS-8 奇妙夜/END",
+        "sourceUrl": "https://prts.wiki/w/DS-8_%E5%A5%87%E5%A6%99%E5%A4%9C/END",
+        "title": "DS-8 奇妙夜/END"
+      },
+      {
+        "chapterTitle": "DS-ST-1 童话伊始",
+        "page": "DS-ST-1_童话伊始/NBT",
+        "pageTitle": "DS-ST-1 童话伊始/NBT",
+        "sourceUrl": "https://prts.wiki/w/DS-ST-1_%E7%AB%A5%E8%AF%9D%E4%BC%8A%E5%A7%8B/NBT",
+        "title": "DS-ST-1 童话伊始/NBT"
+      },
+      {
+        "chapterTitle": "DS-ST-2 遗失的心",
+        "page": "DS-ST-2_遗失的心/NBT",
+        "pageTitle": "DS-ST-2 遗失的心/NBT",
+        "sourceUrl": "https://prts.wiki/w/DS-ST-2_%E9%81%97%E5%A4%B1%E7%9A%84%E5%BF%83/NBT",
+        "title": "DS-ST-2 遗失的心/NBT"
+      },
+      {
+        "chapterTitle": "DS-ST-3 天明以后",
+        "page": "DS-ST-3_天明以后/NBT",
+        "pageTitle": "DS-ST-3 天明以后/NBT",
+        "sourceUrl": "https://prts.wiki/w/DS-ST-3_%E5%A4%A9%E6%98%8E%E4%BB%A5%E5%90%8E/NBT",
+        "title": "DS-ST-3 天明以后/NBT"
       },
       {
         "chapterTitle": "DT-1 源石虫农家乐 行动前",

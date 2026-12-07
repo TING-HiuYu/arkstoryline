@@ -1,0 +1,345 @@
+{
+  "id": "act56side",
+  "slug": "act56side",
+  "title": "星星不愿入睡",
+  "sourceEntryType": "UNKNOWN",
+  "albumKind": "intermezzi",
+  "homeSection": "sideStory",
+  "timelineRank": 1796166000,
+  "gameOrderRank": 8006,
+  "cover": {
+    "primaryImageId": "kv_stars_dont_sleep",
+    "titleImageId": "title_stars_dont_sleep",
+    "backgroundImageId": "storybg_stars_dont_sleep",
+    "storyEntryPicId": "storyEntryPic_act56side",
+    "url": "https://media.prts.wiki/a/a1/%E6%B4%BB%E5%8A%A8%E5%9B%BE%E6%A0%87_%E6%98%9F%E6%98%9F%E4%B8%8D%E6%84%BF%E5%85%A5%E7%9D%A1.png",
+    "source": "stage-kv",
+    "assetStatus": "disabled",
+    "assetPath": "/assets/covers/zh_CN/placeholder.svg"
+  },
+  "startTime": 1796166000,
+  "chapters": [
+    {
+      "id": "act56side--activities__act56side__level_act56side_st01",
+      "albumId": "act56side",
+      "title": "童话伊始",
+      "code": "DS-ST-1",
+      "avgTag": "幕间",
+      "sort": 1,
+      "path": "chapters/act56side--activities__act56side__level_act56side_st01.json",
+      "downloadable": true,
+      "contentSource": {
+        "provider": "prts",
+        "url": "https://prts.wiki/w/DS-ST-1_%E7%AB%A5%E8%AF%9D%E4%BC%8A%E5%A7%8B/NBT",
+        "page": "DS-ST-1_童话伊始/NBT",
+        "kind": "scenario-html"
+      }
+    },
+    {
+      "id": "act56side--activities__act56side__level_act56side_01_beg",
+      "albumId": "act56side",
+      "title": "小仙女",
+      "code": "DS-1",
+      "avgTag": "行动前",
+      "sort": 2,
+      "path": "chapters/act56side--activities__act56side__level_act56side_01_beg.json",
+      "downloadable": true,
+      "contentSource": {
+        "provider": "prts",
+        "url": "https://prts.wiki/w/DS-1_%E5%B0%8F%E4%BB%99%E5%A5%B3/BEG",
+        "page": "DS-1_小仙女/BEG",
+        "kind": "scenario-html"
+      }
+    },
+    {
+      "id": "act56side--activities__act56side__level_act56side_01_end",
+      "albumId": "act56side",
+      "title": "小仙女",
+      "code": "DS-1",
+      "avgTag": "行动后",
+      "sort": 3,
+      "path": "chapters/act56side--activities__act56side__level_act56side_01_end.json",
+      "downloadable": true,
+      "contentSource": {
+        "provider": "prts",
+        "url": "https://prts.wiki/w/DS-1_%E5%B0%8F%E4%BB%99%E5%A5%B3/END",
+        "page": "DS-1_小仙女/END",
+        "kind": "scenario-html"
+      }
+    },
+    {
+      "id": "act56side--activities__act56side__level_act56side_st02",
+      "albumId": "act56side",
+      "title": "遗失的心",
+      "code": "DS-ST-2",
+      "avgTag": "幕间",
+      "sort": 4,
+      "path": "chapters/act56side--activities__act56side__level_act56side_st02.json",
+      "downloadable": true,
+      "contentSource": {
+        "provider": "prts",
+        "url": "https://prts.wiki/w/DS-ST-2_%E9%81%97%E5%A4%B1%E7%9A%84%E5%BF%83/NBT",
+        "page": "DS-ST-2_遗失的心/NBT",
+        "kind": "scenario-html"
+      }
+    },
+    {
+      "id": "act56side--activities__act56side__level_act56side_02_beg",
+      "albumId": "act56side",
+      "title": "藏宝屋",
+      "code": "DS-2",
+      "avgTag": "行动前",
+      "sort": 5,
+      "path": "chapters/act56side--activities__act56side__level_act56side_02_beg.json",
+      "downloadable": true,
+      "contentSource": {
+        "provider": "prts",
+        "url": "https://prts.wiki/w/DS-2_%E8%97%8F%E5%AE%9D%E5%B1%8B/BEG",
+        "page": "DS-2_藏宝屋/BEG",
+        "kind": "scenario-html"
+      }
+    },
+    {
+      "id": "act56side--activities__act56side__level_act56side_02_end",
+      "albumId": "act56side",
+      "title": "藏宝屋",
+      "code": "DS-2",
+      "avgTag": "行动后",
+      "sort": 6,
+      "path": "chapters/act56side--activities__act56side__level_act56side_02_end.json",
+      "downloadable": true,
+      "contentSource": {
+        "provider": "prts",
+        "url": "https://prts.wiki/w/DS-2_%E8%97%8F%E5%AE%9D%E5%B1%8B/END",
+        "page": "DS-2_藏宝屋/END",
+        "kind": "scenario-html"
+      }
+    },
+    {
+      "id": "act56side--activities__act56side__level_act56side_03_beg",
+      "albumId": "act56side",
+      "title": "兔子洞",
+      "code": "DS-3",
+      "avgTag": "行动前",
+      "sort": 7,
+      "path": "chapters/act56side--activities__act56side__level_act56side_03_beg.json",
+      "downloadable": true,
+      "contentSource": {
+        "provider": "prts",
+        "url": "https://prts.wiki/w/DS-3_%E5%85%94%E5%AD%90%E6%B4%9E/BEG",
+        "page": "DS-3_兔子洞/BEG",
+        "kind": "scenario-html"
+      }
+    },
+    {
+      "id": "act56side--activities__act56side__level_act56side_03_end",
+      "albumId": "act56side",
+      "title": "兔子洞",
+      "code": "DS-3",
+      "avgTag": "行动后",
+      "sort": 8,
+      "path": "chapters/act56side--activities__act56side__level_act56side_03_end.json",
+      "downloadable": true,
+      "contentSource": {
+        "provider": "prts",
+        "url": "https://prts.wiki/w/DS-3_%E5%85%94%E5%AD%90%E6%B4%9E/END",
+        "page": "DS-3_兔子洞/END",
+        "kind": "scenario-html"
+      }
+    },
+    {
+      "id": "act56side--activities__act56side__level_act56side_04_beg",
+      "albumId": "act56side",
+      "title": "忘忧乡",
+      "code": "DS-4",
+      "avgTag": "行动前",
+      "sort": 9,
+      "path": "chapters/act56side--activities__act56side__level_act56side_04_beg.json",
+      "downloadable": true,
+      "contentSource": {
+        "provider": "prts",
+        "url": "https://prts.wiki/w/DS-4_%E5%BF%98%E5%BF%A7%E4%B9%A1/BEG",
+        "page": "DS-4_忘忧乡/BEG",
+        "kind": "scenario-html"
+      }
+    },
+    {
+      "id": "act56side--activities__act56side__level_act56side_04_end",
+      "albumId": "act56side",
+      "title": "忘忧乡",
+      "code": "DS-4",
+      "avgTag": "行动后",
+      "sort": 10,
+      "path": "chapters/act56side--activities__act56side__level_act56side_04_end.json",
+      "downloadable": true,
+      "contentSource": {
+        "provider": "prts",
+        "url": "https://prts.wiki/w/DS-4_%E5%BF%98%E5%BF%A7%E4%B9%A1/END",
+        "page": "DS-4_忘忧乡/END",
+        "kind": "scenario-html"
+      }
+    },
+    {
+      "id": "act56side--activities__act56side__level_act56side_05_beg",
+      "albumId": "act56side",
+      "title": "告别日",
+      "code": "DS-5",
+      "avgTag": "行动前",
+      "sort": 11,
+      "path": "chapters/act56side--activities__act56side__level_act56side_05_beg.json",
+      "downloadable": true,
+      "contentSource": {
+        "provider": "prts",
+        "url": "https://prts.wiki/w/DS-5_%E5%91%8A%E5%88%AB%E6%97%A5/BEG",
+        "page": "DS-5_告别日/BEG",
+        "kind": "scenario-html"
+      }
+    },
+    {
+      "id": "act56side--activities__act56side__level_act56side_05_end",
+      "albumId": "act56side",
+      "title": "告别日",
+      "code": "DS-5",
+      "avgTag": "行动后",
+      "sort": 12,
+      "path": "chapters/act56side--activities__act56side__level_act56side_05_end.json",
+      "downloadable": true,
+      "contentSource": {
+        "provider": "prts",
+        "url": "https://prts.wiki/w/DS-5_%E5%91%8A%E5%88%AB%E6%97%A5/END",
+        "page": "DS-5_告别日/END",
+        "kind": "scenario-html"
+      }
+    },
+    {
+      "id": "act56side--activities__act56side__level_act56side_06_beg",
+      "albumId": "act56side",
+      "title": "旧回忆",
+      "code": "DS-6",
+      "avgTag": "行动前",
+      "sort": 13,
+      "path": "chapters/act56side--activities__act56side__level_act56side_06_beg.json",
+      "downloadable": true,
+      "contentSource": {
+        "provider": "prts",
+        "url": "https://prts.wiki/w/DS-6_%E6%97%A7%E5%9B%9E%E5%BF%86/BEG",
+        "page": "DS-6_旧回忆/BEG",
+        "kind": "scenario-html"
+      }
+    },
+    {
+      "id": "act56side--activities__act56side__level_act56side_06_end",
+      "albumId": "act56side",
+      "title": "旧回忆",
+      "code": "DS-6",
+      "avgTag": "行动后",
+      "sort": 14,
+      "path": "chapters/act56side--activities__act56side__level_act56side_06_end.json",
+      "downloadable": true,
+      "contentSource": {
+        "provider": "prts",
+        "url": "https://prts.wiki/w/DS-6_%E6%97%A7%E5%9B%9E%E5%BF%86/END",
+        "page": "DS-6_旧回忆/END",
+        "kind": "scenario-html"
+      }
+    },
+    {
+      "id": "act56side--activities__act56side__level_act56side_07_beg",
+      "albumId": "act56side",
+      "title": "冒险记",
+      "code": "DS-7",
+      "avgTag": "行动前",
+      "sort": 15,
+      "path": "chapters/act56side--activities__act56side__level_act56side_07_beg.json",
+      "downloadable": true,
+      "contentSource": {
+        "provider": "prts",
+        "url": "https://prts.wiki/w/DS-7_%E5%86%92%E9%99%A9%E8%AE%B0/BEG",
+        "page": "DS-7_冒险记/BEG",
+        "kind": "scenario-html"
+      }
+    },
+    {
+      "id": "act56side--activities__act56side__level_act56side_07_end",
+      "albumId": "act56side",
+      "title": "冒险记",
+      "code": "DS-7",
+      "avgTag": "行动后",
+      "sort": 16,
+      "path": "chapters/act56side--activities__act56side__level_act56side_07_end.json",
+      "downloadable": true,
+      "contentSource": {
+        "provider": "prts",
+        "url": "https://prts.wiki/w/DS-7_%E5%86%92%E9%99%A9%E8%AE%B0/END",
+        "page": "DS-7_冒险记/END",
+        "kind": "scenario-html"
+      }
+    },
+    {
+      "id": "act56side--activities__act56side__level_act56side_08_beg",
+      "albumId": "act56side",
+      "title": "奇妙夜",
+      "code": "DS-8",
+      "avgTag": "行动前",
+      "sort": 17,
+      "path": "chapters/act56side--activities__act56side__level_act56side_08_beg.json",
+      "downloadable": true,
+      "contentSource": {
+        "provider": "prts",
+        "url": "https://prts.wiki/w/DS-8_%E5%A5%87%E5%A6%99%E5%A4%9C/BEG",
+        "page": "DS-8_奇妙夜/BEG",
+        "kind": "scenario-html"
+      }
+    },
+    {
+      "id": "act56side--activities__act56side__level_act56side_08_end",
+      "albumId": "act56side",
+      "title": "奇妙夜",
+      "code": "DS-8",
+      "avgTag": "行动后",
+      "sort": 18,
+      "path": "chapters/act56side--activities__act56side__level_act56side_08_end.json",
+      "downloadable": true,
+      "contentSource": {
+        "provider": "prts",
+        "url": "https://prts.wiki/w/DS-8_%E5%A5%87%E5%A6%99%E5%A4%9C/END",
+        "page": "DS-8_奇妙夜/END",
+        "kind": "scenario-html"
+      }
+    },
+    {
+      "id": "act56side--activities__act56side__level_act56side_st03",
+      "albumId": "act56side",
+      "title": "天明以后",
+      "code": "DS-ST-3",
+      "avgTag": "幕间",
+      "sort": 19,
+      "path": "chapters/act56side--activities__act56side__level_act56side_st03.json",
+      "downloadable": true,
+      "contentSource": {
+        "provider": "prts",
+        "url": "https://prts.wiki/w/DS-ST-3_%E5%A4%A9%E6%98%8E%E4%BB%A5%E5%90%8E/NBT",
+        "page": "DS-ST-3_天明以后/NBT",
+        "kind": "scenario-html"
+      }
+    }
+  ],
+  "source": {
+    "providerId": "github-raw",
+    "revision": "a4a8be6de10f69f96490c0d3e7282759b8b0941c",
+    "path": "zh_CN/gamedata/excel/story_review_table.json"
+  },
+  "extras": [],
+  "summary": "离经叛道的小仙女愤然出走，寻找遗失之物\n旧伤未愈的城市中，玻璃的仿制品明灭闪烁\n梦中友人的一次邀约，唤醒遥远昔日的记忆\n照不到阳光的地下深处，藏着孩子们的秘密\n魔法的倒计时走到尽头，引路人也束手无策\n怯懦的梦想家埋葬了旧梦，坠入无眠的深渊\n名为现实的怪物前，只有童话对它爱答不理",
+  "music": {
+    "movementTitle": "泰拉奇谈",
+    "arcTitle": "泰拉奇谈",
+    "tags": [
+      "tag_11",
+      "tag_12",
+      "tag_13"
+    ],
+    "recommended": false,
+    "sourcePage": "stage_table.storylineStorySets"
+  }
+}

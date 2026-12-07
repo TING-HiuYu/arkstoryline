@@ -1,0 +1,21 @@
+{
+  "id": "act56side--activities__act56side__level_act56side_07_beg",
+  "albumId": "act56side",
+  "title": "冒险记",
+  "subtitle": "DS-7",
+  "code": "DS-7",
+  "avgTag": "行动前",
+  "summary": "info/activities/act56side/level_act56side_07_beg",
+  "contentSource": {
+    "provider": "prts",
+    "url": "https://prts.wiki/w/DS-7_%E5%86%92%E9%99%A9%E8%AE%B0/BEG",
+    "page": "DS-7_冒险记/BEG",
+    "kind": "scenario-html"
+  },
+  "navigation": {
+    "previousChapterId": "act56side--activities__act56side__level_act56side_06_end",
+    "nextChapterId": "act56side--activities__act56side__level_act56side_07_end"
+  },
+  "blocks": [],
+  "citations": []
+}

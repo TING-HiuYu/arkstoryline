@@ -1,0 +1,21 @@
+{
+  "id": "act56side--activities__act56side__level_act56side_06_beg",
+  "albumId": "act56side",
+  "title": "旧回忆",
+  "subtitle": "DS-6",
+  "code": "DS-6",
+  "avgTag": "行动前",
+  "summary": "info/activities/act56side/level_act56side_06_beg",
+  "contentSource": {
+    "provider": "prts",
+    "url": "https://prts.wiki/w/DS-6_%E6%97%A7%E5%9B%9E%E5%BF%86/BEG",
+    "page": "DS-6_旧回忆/BEG",
+    "kind": "scenario-html"
+  },
+  "navigation": {
+    "previousChapterId": "act56side--activities__act56side__level_act56side_05_end",
+    "nextChapterId": "act56side--activities__act56side__level_act56side_06_end"
+  },
+  "blocks": [],
+  "citations": []
+}
