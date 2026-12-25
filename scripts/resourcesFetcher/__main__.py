@@ -22,9 +22,6 @@ def main() -> None:
     storyline_parser.add_argument("--storyline-page", default=CONFIG.storyline_page)
     storyline_parser.add_argument("--story-navigation-url", default=CONFIG.story_navigation_url)
     storyline_parser.add_argument("--story-navigation-fixture")
-    storyline_parser.add_argument("--storyline-rendered-fixture")
-    storyline_parser.add_argument("--storyline-parse-fixture")
-    storyline_parser.add_argument("--storyline-cargo-fixture")
     storyline_parser.add_argument("--output-dir", default=CONFIG.data_dir)
     storyline_parser.add_argument("--cache-dir", default=CONFIG.cache_dir)
     storyline_parser.add_argument("--dry-run", action="store_true")
@@ -78,9 +75,6 @@ def main() -> None:
             cache_dir=Path(args.cache_dir),
             story_navigation_url=args.story_navigation_url,
             story_navigation_fixture=Path(args.story_navigation_fixture) if args.story_navigation_fixture else None,
-            rendered_fixture=Path(args.storyline_rendered_fixture) if args.storyline_rendered_fixture else None,
-            parse_fixture=Path(args.storyline_parse_fixture) if args.storyline_parse_fixture else None,
-            cargo_fixture=Path(args.storyline_cargo_fixture) if args.storyline_cargo_fixture else None,
             dry_run=args.dry_run,
         )
         print(json.dumps(result, ensure_ascii=False, indent=2, sort_keys=True))
