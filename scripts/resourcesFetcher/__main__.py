@@ -20,6 +20,8 @@ def main() -> None:
         help="Discover storyline entries from 剧情一览 and build public/data/storyline/index.json",
     )
     storyline_parser.add_argument("--storyline-page", default=CONFIG.storyline_page)
+    storyline_parser.add_argument("--story-navigation-url", default=CONFIG.story_navigation_url)
+    storyline_parser.add_argument("--story-navigation-fixture")
     storyline_parser.add_argument("--storyline-rendered-fixture")
     storyline_parser.add_argument("--storyline-parse-fixture")
     storyline_parser.add_argument("--storyline-cargo-fixture")
@@ -74,6 +76,8 @@ def main() -> None:
             storyline_page=args.storyline_page,
             output_dir=Path(args.output_dir),
             cache_dir=Path(args.cache_dir),
+            story_navigation_url=args.story_navigation_url,
+            story_navigation_fixture=Path(args.story_navigation_fixture) if args.story_navigation_fixture else None,
             rendered_fixture=Path(args.storyline_rendered_fixture) if args.storyline_rendered_fixture else None,
             parse_fixture=Path(args.storyline_parse_fixture) if args.storyline_parse_fixture else None,
             cargo_fixture=Path(args.storyline_cargo_fixture) if args.storyline_cargo_fixture else None,

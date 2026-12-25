@@ -41,6 +41,10 @@ class ResourceFetcherConfig:
     operator_index: str = env_str("ARK_OPERATOR_INDEX", "public/data/operator/index.json")
 
     storyline_page: str = env_str("ARK_STORYLINE_PAGE", "剧情一览")
+    story_navigation_url: str = env_str(
+        "ARK_STORY_NAVIGATION_URL",
+        "https://torappu.prts.wiki/assets/story_navigation/index.json",
+    )
     operator_index_page: str = env_str("ARK_OPERATOR_INDEX_PAGE", "干员一览")
     terra_historicus_url: str = env_str(
         "ARK_TERRA_HISTORICUS_URL",

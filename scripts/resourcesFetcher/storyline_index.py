@@ -23,6 +23,13 @@ TD_TAG_RE = re.compile(r"<td\b[^>]*>(?P<body>.*?)</td>", re.IGNORECASE | re.DOTA
 RENDERED_REVISION_RE = re.compile(r'"wgRevisionId"\s*:\s*(?P<oldid>\d+)')
 GENERIC_OTHER_GROUP_TITLES = {"剧情"}
 OTHER_CATEGORY_TITLES = {"剧情", "特殊", "集成战略", "生息演算", "四月辑录"}
+DEFAULT_STORY_NAVIGATION_URL = "https://torappu.prts.wiki/assets/story_navigation/index.json"
+STORY_NAVIGATION_OTHER_GROUP_TITLES: dict[str, str] = {
+    "roguelike": "集成战略",
+    "sandbox": "生息演算",
+    "april": "四月辑录",
+    "special": "特殊",
+}
 
 
 @dataclass(frozen=True, slots=True)
@@ -54,6 +61,8 @@ def build_storyline_index(
     storyline_page: str,
     output_dir: Path,
     cache_dir: Path,
+    story_navigation_url: str = DEFAULT_STORY_NAVIGATION_URL,
+    story_navigation_fixture: Path | None = None,
     rendered_fixture: Path | None = None,
     parse_fixture: Path | None = None,
     cargo_fixture: Path | None = None,
@@ -68,14 +77,35 @@ def build_storyline_index(
     source_oldid: str | None = None
 
     try:
-        rendered_html = load_rendered_html(rendered_fixture, wiki_client, storyline_page, dry_run=dry_run)
-        attempts.append("rendered")
-        source_oldid = extract_rendered_oldid(rendered_html)
-        entries = parse_storyline_entries_from_rendered_html(rendered_html, base_url=wiki_client.base_url)
+        story_nav_payload = load_story_navigation_payload(
+            story_navigation_fixture,
+            wiki_client,
+            story_navigation_url,
+            dry_run=dry_run,
+        )
+        attempts.append("story-navigation")
+        res_version = story_nav_payload.get("resVersion")
+        if isinstance(res_version, str) and res_version.strip():
+            source_oldid = res_version.strip()
+        entries = parse_storyline_entries_from_story_navigation(
+            story_nav_payload,
+            base_url=wiki_client.base_url,
+        )
         if entries:
-            source_method = "rendered"
+            source_method = "story-navigation"
     except Exception as error:
-        failures.append({"source": "rendered", "message": str(error)})
+        failures.append({"source": "story-navigation", "message": str(error)})
+
+    if not entries:
+        try:
+            rendered_html = load_rendered_html(rendered_fixture, wiki_client, storyline_page, dry_run=dry_run)
+            attempts.append("rendered")
+            source_oldid = extract_rendered_oldid(rendered_html)
+            entries = parse_storyline_entries_from_rendered_html(rendered_html, base_url=wiki_client.base_url)
+            if entries:
+                source_method = "rendered"
+        except Exception as error:
+            failures.append({"source": "rendered", "message": str(error)})
 
     if not entries:
         try:
@@ -100,10 +130,6 @@ def build_storyline_index(
             failures.append({"source": "cargo", "message": str(error)})
 
     index_payload = build_storyline_index_payload(entries, storyline_page, source_method, oldid=source_oldid)
-    storyline_index_path = output_dir / "storyline" / "index.json"
-    storyline_index_path.parent.mkdir(parents=True, exist_ok=True)
-    storyline_index_path.write_text(json.dumps(index_payload, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
-
     section_counts = {
         section: len(index_payload["sections"][section])  # type: ignore[index]
         for section in SECTION_ORDER
@@ -120,6 +146,16 @@ def build_storyline_index(
     diagnostics_path = cache_dir / "diagnostics" / "storyline-index-report.json"
     diagnostics_path.parent.mkdir(parents=True, exist_ok=True)
     diagnostics_path.write_text(json.dumps(report, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+
+    if not entries:
+        raise RuntimeError(
+            f"Failed to discover storyline entries for {storyline_page}; "
+            f"attempts={attempts}, failures={failures}, diagnostics={diagnostics_path}"
+        )
+
+    storyline_index_path = output_dir / "storyline" / "index.json"
+    storyline_index_path.parent.mkdir(parents=True, exist_ok=True)
+    storyline_index_path.write_text(json.dumps(index_payload, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
 
     return {"storylineIndexPath": str(storyline_index_path), "diagnosticsPath": str(diagnostics_path), "report": report}
 
@@ -318,7 +354,119 @@ def extract_leading_other_category_header(header_texts: list[str]) -> str | None
     return None
 
 
+def parse_storyline_entries_from_story_navigation(
+    payload: dict[str, object],
+    *,
+    base_url: str = "https://prts.wiki/",
+) -> list[StorylineEntry]:
+    version = payload.get("version")
+    if version != 1:
+        raise ValueError(f"Unsupported story navigation schema version: {version!r}")
+
+    chapters = payload.get("chapters")
+    if not isinstance(chapters, list):
+        raise ValueError("Story navigation payload missing chapters list")
+
+    entries: list[StorylineEntry] = []
+    for chapter in chapters:
+        if not isinstance(chapter, dict):
+            continue
+
+        chapter_id = normalize_text(str(chapter.get("id") or ""))
+        category = normalize_text(str(chapter.get("category") or "")).lower()
+        chapter_name = normalize_text(str(chapter.get("name") or "")) or None
+        items = chapter.get("items")
+        if not isinstance(items, list):
+            continue
+
+        section, group_title, base_album_title = classify_story_navigation_chapter(
+            category=category,
+            chapter_id=chapter_id,
+            chapter_name=chapter_name,
+        )
+        if section is None:
+            continue
+
+        for item in items:
+            if not isinstance(item, dict):
+                continue
+
+            item_code = normalize_text(str(item.get("code") or ""))
+            item_name = normalize_text(str(item.get("name") or ""))
+            parts = item.get("parts")
+            if not isinstance(parts, list):
+                continue
+
+            album_title = base_album_title
+            if section == "other" and category == "special" and (chapter_id == "act-sp" or chapter_name == "活动"):
+                album_title = item_name or base_album_title
+
+            for part in parts:
+                if not isinstance(part, dict):
+                    continue
+
+                raw_page = normalize_text(str(part.get("page") or ""))
+                if not raw_page:
+                    continue
+
+                page = raw_page.replace(" ", "_")
+                part_label = normalize_text(str(part.get("label") or ""))
+                chapter_title = format_story_navigation_chapter_title(
+                    code=item_code,
+                    name=item_name,
+                    label=part_label,
+                )
+                entries.append(
+                    StorylineEntry(
+                        section=section,
+                        page=page,
+                        title=raw_page,
+                        source_url=build_story_page_url(page, base_url=base_url),
+                        group_title=group_title,
+                        album_title=album_title,
+                        chapter_title=chapter_title,
+                        page_title=raw_page,
+                    )
+                )
+
+    return dedupe_and_sort_entries(entries)
+
+
+def classify_story_navigation_chapter(
+    *,
+    category: str,
+    chapter_id: str,
+    chapter_name: str | None,
+) -> tuple[StorylineSection | None, str | None, str | None]:
+    if category == "main":
+        return "mainline", None, None
+    if category == "sidestory":
+        return "sidestory", None, None
+    if category == "vignette":
+        return "sideStory", None, chapter_name
+    if category == "special":
+        if chapter_id == "main-sp" or chapter_name == "主线":
+            return "mainline", None, None
+        return "other", STORY_NAVIGATION_OTHER_GROUP_TITLES["special"], chapter_name
+    group_title = STORY_NAVIGATION_OTHER_GROUP_TITLES.get(category)
+    if group_title is not None:
+        return "other", group_title, chapter_name
+    return None, None, None
+
+
+def format_story_navigation_chapter_title(*, code: str, name: str, label: str) -> str | None:
+    show_label = bool(label and label != "剧情")
+    tokens = [token for token in (code, name, label if show_label else "") if token]
+    return " ".join(tokens) if tokens else None
+
+
 def parse_storyline_entries_from_cargo(payload: dict[str, object], *, base_url: str = "https://prts.wiki/") -> list[StorylineEntry]:
+    error = payload.get("error")
+    if isinstance(error, dict):
+        code = error.get("code") or "cargo_error"
+        info = error.get("info") or error
+        raise ValueError(f"Cargo API error ({code}): {info}")
+
     rows = payload.get("cargoquery")
     if not isinstance(rows, list):
         return []
@@ -418,6 +566,23 @@ def parse_tag_attributes(attrs_text: str) -> dict[str, str]:
     return parsed
 
 
+def load_story_navigation_payload(
+    fixture: Path | None,
+    client: WikiClient,
+    url: str,
+    *,
+    dry_run: bool,
+) -> dict[str, object]:
+    if fixture is not None:
+        payload = json.loads(fixture.read_text(encoding="utf-8"))
+        if not isinstance(payload, dict):
+            raise ValueError("Story navigation fixture payload must be an object")
+        return payload
+    if dry_run:
+        raise RuntimeError("No story navigation fixture provided in dry-run mode")
+    return client.fetch_story_navigation(url)
+
+
 def load_rendered_html(
     fixture: Path | None,
     client: WikiClient,
@@ -465,7 +630,7 @@ def load_cargo_payload(
     return client.cargo_query(
         tables="剧情一览",
         fields="name=title,page,category",
-        limit="800",
+        limit="500",
     )
 
 
