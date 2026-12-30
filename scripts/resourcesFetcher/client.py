@@ -46,6 +46,9 @@ class WikiClient:
     def cargo_query(self, **params: str) -> dict[str, Any]:
         return self._request_json(self.build_api_url({"action": "cargoquery", "format": "json", **params}))
 
+    def fetch_story_navigation(self, url: str) -> dict[str, Any]:
+        return self._request_json(url)
+
     def build_page_url(self, page: str) -> str:
         return urljoin(self.base_url, "w/" + quote(page, safe="/"))
 
